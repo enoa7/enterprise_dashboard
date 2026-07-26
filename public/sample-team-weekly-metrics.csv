@@ -1,0 +1,19 @@
+team_id,team_name,team_category,work_model,work_unit,period_start,period_end,planned_items,completed_planned_items,unplanned_completed_items,active_items,blocked_items,overdue_items,returned_items,load_status,outcome_confidence,data_as_of
+T-TECH-01,Digital Sales Squad,Technology,Sprint,work item,2026-07-06,2026-07-12,17,13,2,10,3,2,2,Watch,Medium,26 July 2026 5:30 PM WIB
+T-TECH-01,Digital Sales Squad,Technology,Sprint,work item,2026-07-13,2026-07-19,18,14,3,10,2,2,1,Watch,Medium,26 July 2026 5:30 PM WIB
+T-TECH-01,Digital Sales Squad,Technology,Sprint,work item,2026-07-20,2026-07-26,18,15,3,9,2,1,1,Watch,Medium,26 July 2026 5:30 PM WIB
+T-CHG-01,Enterprise Change Enablement,Change,Campaign,change action,2026-07-06,2026-07-12,11,9,2,6,2,1,1,Watch,Medium,26 July 2026 5:30 PM WIB
+T-CHG-01,Enterprise Change Enablement,Change,Campaign,change action,2026-07-13,2026-07-19,12,10,2,5,1,1,0,Sustainable,High,26 July 2026 5:30 PM WIB
+T-CHG-01,Enterprise Change Enablement,Change,Campaign,change action,2026-07-20,2026-07-26,12,11,2,5,1,1,0,Sustainable,High,26 July 2026 5:30 PM WIB
+T-COE-01,Agile COE Enablement,Centre of Excellence,Continuous,enablement outcome,2026-07-06,2026-07-12,9,7,2,5,1,1,1,Watch,Medium,26 July 2026 5:30 PM WIB
+T-COE-01,Agile COE Enablement,Centre of Excellence,Continuous,enablement outcome,2026-07-13,2026-07-19,10,8,3,5,0,0,1,Sustainable,High,26 July 2026 5:30 PM WIB
+T-COE-01,Agile COE Enablement,Centre of Excellence,Continuous,enablement outcome,2026-07-20,2026-07-26,10,9,3,4,0,0,1,Sustainable,High,26 July 2026 5:30 PM WIB
+T-OPS-01,Branch Service Operations,Operations,Service,service improvement,2026-07-06,2026-07-12,20,17,4,9,2,3,3,Watch,Medium,26 July 2026 5:30 PM WIB
+T-OPS-01,Branch Service Operations,Operations,Service,service improvement,2026-07-13,2026-07-19,21,18,5,8,2,2,2,Watch,Medium,26 July 2026 5:30 PM WIB
+T-OPS-01,Branch Service Operations,Operations,Service,service improvement,2026-07-20,2026-07-26,22,20,5,7,1,2,2,Watch,Medium,26 July 2026 5:30 PM WIB
+T-PROJ-01,Sustainability Reporting Project,Project,Stage-gate,project deliverable,2026-07-06,2026-07-12,7,5,1,5,2,1,0,Watch,Medium,26 July 2026 5:30 PM WIB
+T-PROJ-01,Sustainability Reporting Project,Project,Stage-gate,project deliverable,2026-07-13,2026-07-19,8,5,1,6,2,2,0,Watch,Low,26 July 2026 5:30 PM WIB
+T-PROJ-01,Sustainability Reporting Project,Project,Stage-gate,project deliverable,2026-07-20,2026-07-26,8,5,1,6,3,2,0,Overloaded,Low,26 July 2026 5:30 PM WIB
+T-CORP-01,Strategic Planning Office,Corporate,Planning cycle,planning action,2026-07-06,2026-07-12,8,7,1,4,0,1,0,Sustainable,High,26 July 2026 5:30 PM WIB
+T-CORP-01,Strategic Planning Office,Corporate,Planning cycle,planning action,2026-07-13,2026-07-19,9,8,1,4,0,0,0,Sustainable,High,26 July 2026 5:30 PM WIB
+T-CORP-01,Strategic Planning Office,Corporate,Planning cycle,planning action,2026-07-20,2026-07-26,9,8,2,4,0,0,0,Sustainable,High,26 July 2026 5:30 PM WIB

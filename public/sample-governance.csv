@@ -1,0 +1,69 @@
+issue_key,record_type,summary,initiative_key,owner,rating,due_date,urgency,days_overdue,milestone_type,planned_date,forecast_date,actual_date,milestone_status,criticality,lifecycle_stage,sequence,stage_status,confidence,variance_reason,data_as_of
+RSK-041,Risk,Vendor API certification may miss launch window,ASE-105,Siti Hajar,Critical,02-Aug-26,,,,,,,,,,,,,,26 July 2026 5:30 PM WIB
+RSK-039,Risk,Insufficient coaching capacity across TDTs,ASE-104,Hakim Zulkifli,High,09-Aug-26,,,,,,,,,,,,,,26 July 2026 5:30 PM WIB
+RSK-036,Risk,Credit policy scope may extend design cycle,ASE-102,Farid Rahman,High,12-Aug-26,,,,,,,,,,,,,,26 July 2026 5:30 PM WIB
+DEC-024,Decision,Approve SME credit policy exceptions for pilot,ASE-102,Credit Committee,,24-Jul-26,Overdue,,,,,,,,,,,,,26 July 2026 5:30 PM WIB
+DEC-027,Decision,Select fallback launch scope,ASE-105,SteerCo,,29-Jul-26,Due soon,,,,,,,,,,,,,26 July 2026 5:30 PM WIB
+DEC-029,Decision,Confirm enterprise role taxonomy owner,ASE-107,People Council,,01-Aug-26,Due soon,,,,,,,,,,,,,26 July 2026 5:30 PM WIB
+MLS-118,Milestone,Complete partner integration test,ASE-105,Digital Sales,,18-Jul-26,,8,Gate,18-Jul-26,18-Jul-26,,Overdue,Critical,,,,,,26 July 2026 5:30 PM WIB
+MLS-111,Milestone,Wave 2 TDT adoption baseline,ASE-104,Transformation Office,,21-Jul-26,,5,Review,21-Jul-26,21-Jul-26,,Overdue,Major,,,,,,26 July 2026 5:30 PM WIB
+MLS-107,Milestone,Agree future-state credit journey,ASE-102,SME Banking,,23-Jul-26,,3,Approval,23-Jul-26,23-Jul-26,,Overdue,Major,,,,,,26 July 2026 5:30 PM WIB
+MLS-120,Milestone,Pre-launch readiness gate,ASE-103,Branch Transformation,,15-Aug-26,,0,Gate,15-Aug-26,15-Aug-26,,Upcoming,Critical,,,,,,26 July 2026 5:30 PM WIB
+MLS-125,Milestone,Digital onboarding pilot starts,ASE-101,Customer Experience,,07-Oct-26,,0,Pilot,30-Sep-26,07-Oct-26,,At Risk,Major,,,,,,26 July 2026 5:30 PM WIB
+MLS-130,Milestone,Benefits realisation review,ASE-106,Process Excellence,,20-Oct-26,,0,Review,20-Oct-26,20-Oct-26,,Upcoming,Standard,,,,,,26 July 2026 5:30 PM WIB
+LC-101-01,Lifecycle Gate,Discovery complete,ASE-101,Nur Aisyah,,,,,,31-Mar-26,31-Mar-26,29-Mar-26,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-101-02,Lifecycle Gate,Plan and design complete,ASE-101,Nur Aisyah,,,,,,31-May-26,31-May-26,30-May-26,,,Plan & Design,2,Complete,High,,26 July 2026 5:30 PM WIB
+LC-101-03,Lifecycle Gate,Pre-build approval,ASE-101,Nur Aisyah,,,,,,15-Jun-26,15-Jun-26,15-Jun-26,,,Pre-Build Gate,3,Complete,High,,26 July 2026 5:30 PM WIB
+LC-101-04,Lifecycle Gate,Build complete,ASE-101,Nur Aisyah,,,,,,30-Sep-26,07-Oct-26,,,,Build,4,Active,Medium,Pilot integration forecast moved,26 July 2026 5:30 PM WIB
+LC-101-05,Lifecycle Gate,Pre-launch approval,ASE-101,Nur Aisyah,,,,,,31-Oct-26,07-Nov-26,,,,Pre-Launch Gate,5,Not Started,Medium,Pilot integration forecast moved,26 July 2026 5:30 PM WIB
+LC-101-06,Lifecycle Gate,Launch complete,ASE-101,Nur Aisyah,,,,,,30-Nov-26,30-Nov-26,,,,Launch,6,Not Started,Medium,,26 July 2026 5:30 PM WIB
+LC-101-07,Lifecycle Gate,Monitor and refine complete,ASE-101,Nur Aisyah,,,,,,18-Dec-26,18-Dec-26,,,,Monitor & Refine,7,Not Started,Medium,,26 July 2026 5:30 PM WIB
+LC-102-01,Lifecycle Gate,Discovery complete,ASE-102,Farid Rahman,,,,,,31-May-26,31-May-26,30-May-26,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-102-02,Lifecycle Gate,Plan and design complete,ASE-102,Farid Rahman,,,,,,31-Jul-26,15-Aug-26,,,,Plan & Design,2,Active,Low,Credit policy decision pending,26 July 2026 5:30 PM WIB
+LC-102-03,Lifecycle Gate,Pre-build approval,ASE-102,Farid Rahman,,,,,,15-Aug-26,31-Aug-26,,,,Pre-Build Gate,3,Not Started,Low,Credit policy decision pending,26 July 2026 5:30 PM WIB
+LC-102-04,Lifecycle Gate,Build complete,ASE-102,Farid Rahman,,,,,,30-Nov-26,15-Dec-26,,,,Build,4,Not Started,Low,Design baseline moved,26 July 2026 5:30 PM WIB
+LC-102-05,Lifecycle Gate,Pre-launch approval,ASE-102,Farid Rahman,,,,,,15-Dec-26,05-Jan-27,,,,Pre-Launch Gate,5,Not Started,Low,Design baseline moved,26 July 2026 5:30 PM WIB
+LC-102-06,Lifecycle Gate,Launch complete,ASE-102,Farid Rahman,,,,,,15-Jan-27,05-Feb-27,,,,Launch,6,Not Started,Low,Design baseline moved,26 July 2026 5:30 PM WIB
+LC-102-07,Lifecycle Gate,Monitor and refine complete,ASE-102,Farid Rahman,,,,,,12-Feb-27,05-Mar-27,,,,Monitor & Refine,7,Not Started,Low,Design baseline moved,26 July 2026 5:30 PM WIB
+LC-103-01,Lifecycle Gate,Discovery complete,ASE-103,Mei Ling Tan,,,,,,31-Jan-26,31-Jan-26,29-Jan-26,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-103-02,Lifecycle Gate,Plan and design complete,ASE-103,Mei Ling Tan,,,,,,31-Mar-26,31-Mar-26,30-Mar-26,,,Plan & Design,2,Complete,High,,26 July 2026 5:30 PM WIB
+LC-103-03,Lifecycle Gate,Pre-build approval,ASE-103,Mei Ling Tan,,,,,,15-Apr-26,15-Apr-26,15-Apr-26,,,Pre-Build Gate,3,Complete,High,,26 July 2026 5:30 PM WIB
+LC-103-04,Lifecycle Gate,Build complete,ASE-103,Mei Ling Tan,,,,,,30-Jun-26,30-Jun-26,28-Jun-26,,,Build,4,Complete,High,,26 July 2026 5:30 PM WIB
+LC-103-05,Lifecycle Gate,Pre-launch approval,ASE-103,Mei Ling Tan,,,,,,15-Aug-26,15-Aug-26,,,,Pre-Launch Gate,5,Active,High,,26 July 2026 5:30 PM WIB
+LC-103-06,Lifecycle Gate,Launch complete,ASE-103,Mei Ling Tan,,,,,,31-Aug-26,31-Aug-26,,,,Launch,6,Not Started,High,,26 July 2026 5:30 PM WIB
+LC-103-07,Lifecycle Gate,Monitor and refine complete,ASE-103,Mei Ling Tan,,,,,,30-Sep-26,30-Sep-26,,,,Monitor & Refine,7,Not Started,High,,26 July 2026 5:30 PM WIB
+LC-104-01,Lifecycle Gate,Discovery complete,ASE-104,Hakim Zulkifli,,,,,,28-Feb-26,28-Feb-26,27-Feb-26,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-104-02,Lifecycle Gate,Plan and design complete,ASE-104,Hakim Zulkifli,,,,,,30-Apr-26,30-Apr-26,30-Apr-26,,,Plan & Design,2,Complete,High,,26 July 2026 5:30 PM WIB
+LC-104-03,Lifecycle Gate,Pre-build approval,ASE-104,Hakim Zulkifli,,,,,,15-May-26,15-May-26,15-May-26,,,Pre-Build Gate,3,Complete,High,,26 July 2026 5:30 PM WIB
+LC-104-04,Lifecycle Gate,Build complete,ASE-104,Hakim Zulkifli,,,,,,31-Aug-26,15-Sep-26,,,,Build,4,Active,Medium,Coaching capacity constrained,26 July 2026 5:30 PM WIB
+LC-104-05,Lifecycle Gate,Pre-launch approval,ASE-104,Hakim Zulkifli,,,,,,30-Sep-26,15-Oct-26,,,,Pre-Launch Gate,5,Not Started,Medium,Coaching capacity constrained,26 July 2026 5:30 PM WIB
+LC-104-06,Lifecycle Gate,Launch complete,ASE-104,Hakim Zulkifli,,,,,,31-Oct-26,15-Nov-26,,,,Launch,6,Not Started,Medium,Adoption waves shifted,26 July 2026 5:30 PM WIB
+LC-104-07,Lifecycle Gate,Monitor and refine complete,ASE-104,Hakim Zulkifli,,,,,,28-Nov-26,12-Dec-26,,,,Monitor & Refine,7,Not Started,Medium,Adoption waves shifted,26 July 2026 5:30 PM WIB
+LC-105-01,Lifecycle Gate,Discovery complete,ASE-105,Siti Hajar,,,,,,31-Jan-26,31-Jan-26,30-Jan-26,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-105-02,Lifecycle Gate,Plan and design complete,ASE-105,Siti Hajar,,,,,,31-Mar-26,31-Mar-26,31-Mar-26,,,Plan & Design,2,Complete,High,,26 July 2026 5:30 PM WIB
+LC-105-03,Lifecycle Gate,Pre-build approval,ASE-105,Siti Hajar,,,,,,15-Apr-26,15-Apr-26,15-Apr-26,,,Pre-Build Gate,3,Complete,High,,26 July 2026 5:30 PM WIB
+LC-105-04,Lifecycle Gate,Build complete,ASE-105,Siti Hajar,,,,,,31-Jul-26,31-Aug-26,,,,Build,4,Active,Low,Vendor certification delayed,26 July 2026 5:30 PM WIB
+LC-105-05,Lifecycle Gate,Pre-launch approval,ASE-105,Siti Hajar,,,,,,31-Aug-26,30-Sep-26,,,,Pre-Launch Gate,5,Not Started,Low,Vendor certification delayed,26 July 2026 5:30 PM WIB
+LC-105-06,Lifecycle Gate,Launch complete,ASE-105,Siti Hajar,,,,,,30-Sep-26,31-Oct-26,,,,Launch,6,Not Started,Low,Launch window at risk,26 July 2026 5:30 PM WIB
+LC-105-07,Lifecycle Gate,Monitor and refine complete,ASE-105,Siti Hajar,,,,,,15-Oct-26,20-Nov-26,,,,Monitor & Refine,7,Not Started,Low,Launch window at risk,26 July 2026 5:30 PM WIB
+LC-106-01,Lifecycle Gate,Discovery complete,ASE-106,Daniel Wong,,,,,,30-Nov-25,30-Nov-25,28-Nov-25,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-106-02,Lifecycle Gate,Plan and design complete,ASE-106,Daniel Wong,,,,,,31-Jan-26,31-Jan-26,30-Jan-26,,,Plan & Design,2,Complete,High,,26 July 2026 5:30 PM WIB
+LC-106-03,Lifecycle Gate,Pre-build approval,ASE-106,Daniel Wong,,,,,,15-Feb-26,15-Feb-26,15-Feb-26,,,Pre-Build Gate,3,Complete,High,,26 July 2026 5:30 PM WIB
+LC-106-04,Lifecycle Gate,Build complete,ASE-106,Daniel Wong,,,,,,30-Apr-26,30-Apr-26,29-Apr-26,,,Build,4,Complete,High,,26 July 2026 5:30 PM WIB
+LC-106-05,Lifecycle Gate,Pre-launch approval,ASE-106,Daniel Wong,,,,,,31-May-26,31-May-26,31-May-26,,,Pre-Launch Gate,5,Complete,High,,26 July 2026 5:30 PM WIB
+LC-106-06,Lifecycle Gate,Launch complete,ASE-106,Daniel Wong,,,,,,30-Jun-26,30-Jun-26,30-Jun-26,,,Launch,6,Complete,High,,26 July 2026 5:30 PM WIB
+LC-106-07,Lifecycle Gate,Monitor and refine complete,ASE-106,Daniel Wong,,,,,,22-Aug-26,22-Aug-26,,,,Monitor & Refine,7,Active,High,,26 July 2026 5:30 PM WIB
+LC-107-01,Lifecycle Gate,Discovery complete,ASE-107,Amira Khalid,,,,,,31-Aug-26,15-Sep-26,,,,Discovery,1,Active,Low,Role taxonomy alignment pending,26 July 2026 5:30 PM WIB
+LC-107-02,Lifecycle Gate,Plan and design complete,ASE-107,Amira Khalid,,,,,,31-Oct-26,15-Nov-26,,,,Plan & Design,2,Not Started,Low,Role taxonomy alignment pending,26 July 2026 5:30 PM WIB
+LC-107-03,Lifecycle Gate,Pre-build approval,ASE-107,Amira Khalid,,,,,,15-Nov-26,30-Nov-26,,,,Pre-Build Gate,3,Not Started,Low,Role taxonomy alignment pending,26 July 2026 5:30 PM WIB
+LC-107-04,Lifecycle Gate,Build complete,ASE-107,Amira Khalid,,,,,,31-Jan-27,28-Feb-27,,,,Build,4,Not Started,Low,Capability assessment shifted,26 July 2026 5:30 PM WIB
+LC-107-05,Lifecycle Gate,Pre-launch approval,ASE-107,Amira Khalid,,,,,,15-Feb-27,15-Mar-27,,,,Pre-Launch Gate,5,Not Started,Low,Capability assessment shifted,26 July 2026 5:30 PM WIB
+LC-107-06,Lifecycle Gate,Launch complete,ASE-107,Amira Khalid,,,,,,28-Feb-27,31-Mar-27,,,,Launch,6,Not Started,Low,Capability assessment shifted,26 July 2026 5:30 PM WIB
+LC-107-07,Lifecycle Gate,Monitor and refine complete,ASE-107,Amira Khalid,,,,,,31-Mar-27,30-Apr-27,,,,Monitor & Refine,7,Not Started,Low,Capability assessment shifted,26 July 2026 5:30 PM WIB
+LC-108-01,Lifecycle Gate,Discovery complete,ASE-108,Raj Kumar,,,,,,30-Jun-26,30-Jun-26,30-Jun-26,,,Discovery,1,Complete,High,,26 July 2026 5:30 PM WIB
+LC-108-02,Lifecycle Gate,Plan and design complete,ASE-108,Raj Kumar,,,,,,31-Aug-26,31-Aug-26,,,,Plan & Design,2,Active,Medium,,26 July 2026 5:30 PM WIB
+LC-108-03,Lifecycle Gate,Pre-build approval,ASE-108,Raj Kumar,,,,,,15-Sep-26,15-Sep-26,,,,Pre-Build Gate,3,Not Started,Medium,,26 July 2026 5:30 PM WIB
+LC-108-04,Lifecycle Gate,Build complete,ASE-108,Raj Kumar,,,,,,31-Jan-27,31-Jan-27,,,,Build,4,Not Started,Medium,,26 July 2026 5:30 PM WIB
+LC-108-05,Lifecycle Gate,Pre-launch approval,ASE-108,Raj Kumar,,,,,,28-Feb-27,28-Feb-27,,,,Pre-Launch Gate,5,Not Started,Medium,,26 July 2026 5:30 PM WIB
+LC-108-06,Lifecycle Gate,Launch complete,ASE-108,Raj Kumar,,,,,,31-Mar-27,31-Mar-27,,,,Launch,6,Not Started,Medium,,26 July 2026 5:30 PM WIB
+LC-108-07,Lifecycle Gate,Monitor and refine complete,ASE-108,Raj Kumar,,,,,,30-Apr-27,30-Apr-27,,,,Monitor & Refine,7,Not Started,Medium,,26 July 2026 5:30 PM WIB
